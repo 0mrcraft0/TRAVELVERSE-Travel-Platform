@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://0mrcraft0.github.io/TRAVELVERSE-Travel-Platform/sitemap.xml

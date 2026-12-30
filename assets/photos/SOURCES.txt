@@ -1,0 +1,10 @@
+assets/photos/66b625c17b45e1c7.webp  https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85
+assets/photos/39f77cfaf1e2fa08.webp  https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85
+assets/photos/352a546391dfcd33.webp  https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85
+assets/photos/5a99e367f6dfaf6e.webp  https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&fit=crop&w=900&q=85
+assets/photos/4ff8199f57e3366c.webp  https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?auto=format&fit=crop&w=1000&q=85
+assets/photos/2892a3b290531333.webp  https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85
+assets/photos/c9293e66417a974a.webp  https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1000&q=85
+assets/photos/542cd514751a7c82.webp  https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=2000&q=85
+assets/photos/e23b1af9b40e0e4c.jpg  https://images.unsplash.com/photo-1470214304380-aadaedcfff1b?auto=format&fit=crop&w=1200&q=85 (original unavailable, replaced by Dubai photo)
+Images from Unsplash. See https://unsplash.com/license

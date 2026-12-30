@@ -1,8 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-project="3">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="TRAVELVERSE — curated journeys for curious people."><title>TRAVELVERSE — Go somewhere unforgettable</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<script>(function(){try{var r=document.documentElement;r.dataset.theme=localStorage.getItem("liquid-theme")||"light";r.lang=localStorage.getItem("liquid-lang")||"en"}catch(e){document.documentElement.dataset.theme="light"}})();</script>
+<link rel="stylesheet" href="liquid-glass.css?v=1">
+  <link rel="stylesheet" href="demo-extra.css?v=1">
 </head>
 <body>
 <header class="site-header"><a class="brand" href="#top"><span class="brand-mark">✳</span>TRAVELVERSE</a><nav class="main-nav"><a class="active" href="#explore">Explore</a><a href="#stays">Stays</a><a href="#experiences">Experiences</a><a href="#guides">Guides</a></nav><div class="header-actions"><button class="icon-button" aria-label="Search">⌕</button><button class="avatar" aria-label="Profile">AM</button><button class="menu-button" aria-label="Menu">☰</button></div></header>
@@ -14,4 +17,7 @@
 <section class="section trips" id="experiences"><div class="section-heading"><div><p class="eyebrow">02 / INSPO FOR YOU</p><h2>Trips worth<br><em>taking.</em></h2></div><button class="text-link text-button" id="shuffleTrips">Shuffle trips <span>⤨</span></button></div><div class="trip-grid" id="tripGrid"></div></section>
 <section class="planner-section" id="stays"><div class="planner-intro"><p class="eyebrow light">YOUR TRIP, YOUR WAY</p><h2>Build a trip<br>that feels <em>like you.</em></h2><p>Save places as you wander. We'll help you turn a collection of moments into one beautiful journey.</p><button class="outline-light" id="plannerButton">Open my trip <span>↗</span></button></div><div class="planner-card"><div class="planner-card-head"><span>MY DUBAI EDIT</span><span id="savedCount">0 SAVED</span></div><div class="planner-list" id="plannerList"><p class="empty-planner">Your saved places will appear here.</p></div><div class="planner-total"><span>EST. TRIP VALUE</span><strong id="tripValue">$0</strong></div></div></section>
 </main><footer><a class="brand" href="#top"><span class="brand-mark">✳</span>TRAVELVERSE</a><p>Go somewhere unforgettable.</p><span class="footer-meta">© 2024 TRAVELVERSE · MADE FOR THE CURIOUS</span></footer><script src="app.js"></script>
+<script src="demo-kit.js" defer></script>
+  <script src="demo-enhancements.js" defer></script>
+  <script src="liquid-ui.js?v=1" defer></script>
 </body></html>

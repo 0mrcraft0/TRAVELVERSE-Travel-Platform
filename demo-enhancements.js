@@ -14,17 +14,5 @@
  toggleSave=name=>{saved=saved.includes(name)?saved.filter(n=>n!==name):[...saved,name];update()};
  on('[data-plan-remove],[data-plan-move]',(e,b)=>{e.preventDefault();const remove=b.hasAttribute('data-plan-remove'),i=Number(remove?b.dataset.planRemove:b.dataset.planMove);if(remove)saved.splice(i,1);else if(i>0)[saved[i-1],saved[i]]=[saved[i],saved[i-1]];update()});
 
- const {modal}=DemoKit;
- on('#searchButton',e=>{e.preventDefault();e.stopImmediatePropagation();
-  const q=fields[1].querySelector('input').value.trim().toLowerCase(),mode=document.querySelector('.search-tab.active').dataset.mode,people=Number(fields[3].querySelector('input').value),date=fields[2].querySelector('input').value,origin=fields[0].querySelector('input').value.trim();
-  if(!date||!Number.isInteger(people)||people<1||people>12){document.querySelector('.search-field input[type=number]').reportValidity();return}
-  const matches=destinations.filter(d=>!q||(d.name+' '+d.place+' '+d.type).toLowerCase().includes(q));
-  const factor=mode==='Flights'?.55:mode==='Hotels'?.38:.18;
-  const d=modal(L('Demo search results','Результаты демо-поиска'),'<p>'+esc(origin)+' · '+esc(date)+' · '+people+'</p><div class="demo-results">'+(matches.length?matches.map(x=>'<button data-place="'+esc(x.name)+'">'+esc(x.name)+' · $'+Math.round(x.price*factor*people).toLocaleString()+'</button>').join(''):'<p>'+L('No matching destinations.','Направления не найдены.')+'</p>')+'</div><p class="demo-note">'+L('Illustrative prices for this prototype.','Примерные цены для прототипа.')+'</p>');
-  d.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>{if(!saved.includes(b.dataset.place))toggleSave(b.dataset.place);d.close();document.querySelector('#stays').scrollIntoView({behavior:'smooth'})});
-  document.querySelector('#searchStatus').textContent=L('Matching destinations: ','Найдено направлений: ')+matches.length;
- });
- on('.trip-card .text-link',(e,b)=>{e.preventDefault();e.stopImmediatePropagation();const title=b.closest('.trip-card').querySelector('h3').textContent;const trip=trips.find(t=>t.name===title);modal(title,'<p>'+esc(trip.meta)+' · '+esc(trip.price)+'</p><p>'+L('Explore destinations to build your own saved itinerary.','Выберите направления и сохраните их в своём планировщике.')+'</p>')});
-
  update();
 })();
